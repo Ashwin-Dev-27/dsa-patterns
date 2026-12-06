@@ -26,12 +26,12 @@ Every solution is:
 | Metric | Value |
 |:---|:---|
 | 🌐 **Global Rank** | #3,076,135 |
-| ✅ **Total Solved** | **44** / 4129 &nbsp;`1.1%` |
-| 🟢 Easy | 14 / 978 &nbsp; `░░░░░░░░░░` |
-| 🟡 Medium | 29 / 2155 &nbsp; `░░░░░░░░░░` |
-| 🔴 Hard | 1 / 996 &nbsp; `░░░░░░░░░░` |
+| ✅ **Total Solved** | **45** / 4137 &nbsp;`1.1%` |
+| 🟢 Easy | 15 / 979 &nbsp; `░░░░░░░░░░` |
+| 🟡 Medium | 29 / 2160 &nbsp; `░░░░░░░░░░` |
+| 🔴 Hard | 1 / 998 &nbsp; `░░░░░░░░░░` |
 
-<sub>🕐 Last synced: 05 Dec 2026 · 11:01 UTC</sub>
+<sub>🕐 Last synced: 06 Dec 2026 · 10:43 UTC</sub>
 <!-- LEETCODE-STATS:END -->
 
 ---
