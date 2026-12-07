@@ -25,13 +25,13 @@ Every solution is:
 
 | Metric | Value |
 |:---|:---|
-| 🌐 **Global Rank** | #3,076,135 |
+| 🌐 **Global Rank** | #3,037,804 |
 | ✅ **Total Solved** | **45** / 4137 &nbsp;`1.1%` |
 | 🟢 Easy | 15 / 979 &nbsp; `░░░░░░░░░░` |
 | 🟡 Medium | 29 / 2160 &nbsp; `░░░░░░░░░░` |
 | 🔴 Hard | 1 / 998 &nbsp; `░░░░░░░░░░` |
 
-<sub>🕐 Last synced: 06 Dec 2026 · 10:43 UTC</sub>
+<sub>🕐 Last synced: 07 Dec 2026 · 11:55 UTC</sub>
 <!-- LEETCODE-STATS:END -->
 
 ---
