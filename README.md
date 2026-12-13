@@ -25,13 +25,13 @@ Every solution is:
 
 | Metric | Value |
 |:---|:---|
-| 🌐 **Global Rank** | #2,772,152 |
-| ✅ **Total Solved** | **52** / 4138 &nbsp;`1.3%` |
-| 🟢 Easy | 20 / 979 &nbsp; `░░░░░░░░░░` |
-| 🟡 Medium | 31 / 2160 &nbsp; `░░░░░░░░░░` |
-| 🔴 Hard | 1 / 999 &nbsp; `░░░░░░░░░░` |
+| 🌐 **Global Rank** | #2,773,206 |
+| ✅ **Total Solved** | **61** / 4142 &nbsp;`1.5%` |
+| 🟢 Easy | 26 / 980 &nbsp; `░░░░░░░░░░` |
+| 🟡 Medium | 33 / 2162 &nbsp; `░░░░░░░░░░` |
+| 🔴 Hard | 2 / 1000 &nbsp; `░░░░░░░░░░` |
 
-<sub>🕐 Last synced: 12 Dec 2026 · 17:10 UTC</sub>
+<sub>🕐 Last synced: 13 Dec 2026 · 16:28 UTC</sub>
 <!-- LEETCODE-STATS:END -->
 
 ---
