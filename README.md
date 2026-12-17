@@ -31,7 +31,7 @@ Every solution is:
 | 🟡 Medium | 33 / 2162 &nbsp; `░░░░░░░░░░` |
 | 🔴 Hard | 2 / 1001 &nbsp; `░░░░░░░░░░` |
 
-<sub>🕐 Last synced: 16 Dec 2026 · 13:39 UTC</sub>
+<sub>🕐 Last synced: 17 Dec 2026 · 08:43 UTC</sub>
 <!-- LEETCODE-STATS:END -->
 
 ---
